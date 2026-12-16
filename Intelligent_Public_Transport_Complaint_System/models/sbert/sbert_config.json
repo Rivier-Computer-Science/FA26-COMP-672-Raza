@@ -1,0 +1,286 @@
+{
+    "phase": "Phase 6 - Sentence-BERT Proposed Model",
+    "model": "Sentence-BERT + Logistic Regression",
+    "encoder_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "encoder_local_path": "artifacts/models/sbert/sentence_transformer",
+    "embedding_dimension": 384,
+    "embedding_normalization": true,
+    "embedding_batch_size": 32,
+    "device": "cpu",
+    "random_seed": 42,
+    "text_column": "Cleaned_Tweet",
+    "target_column": "Category",
+    "training_data": "data/splits/train.csv",
+    "validation_data": "data/splits/validation.csv",
+    "testing_data": "data/splits/test.csv",
+    "logistic_regression_settings": {
+        "C": 2.0,
+        "class_weight": "balanced",
+        "max_iter": 2000,
+        "solver": "lbfgs",
+        "random_state": 42
+    },
+    "best_validation_macro_f1": 0.5284297609006139,
+    "number_of_settings_tested": 8,
+    "encoder_load_time_seconds": 69.75136320000001,
+    "embedding_generation_times_seconds": {
+        "train": 85.27591589999975,
+        "validation": 20.8901292999999,
+        "test": 19.969374700000117,
+        "total": 126.13541989999976
+    },
+    "final_classifier_training_time_seconds": 4.001747399999658,
+    "encoder_save_time_seconds": 0.43906740000056743,
+    "test_metrics": {
+        "model": "Sentence-BERT + Logistic Regression",
+        "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+        "test_records": 651,
+        "test_accuracy": 0.6482334869431644,
+        "macro_precision": 0.4837242894900314,
+        "macro_recall": 0.624307530095657,
+        "macro_f1": 0.5188468670377506,
+        "weighted_f1": 0.6641222514715601,
+        "prediction_time_seconds": 0.002147599999261729,
+        "classification_report": {
+            "cleanliness": {
+                "precision": 0.5686274509803921,
+                "recall": 0.6744186046511628,
+                "f1-score": 0.6170212765957447,
+                "support": 43.0
+            },
+            "facilities_service": {
+                "precision": 0.5581395348837209,
+                "recall": 0.34285714285714286,
+                "f1-score": 0.4247787610619469,
+                "support": 70.0
+            },
+            "food_catering": {
+                "precision": 0.3125,
+                "recall": 0.6666666666666666,
+                "f1-score": 0.425531914893617,
+                "support": 15.0
+            },
+            "medical_assistance": {
+                "precision": 0.375,
+                "recall": 1.0,
+                "f1-score": 0.5454545454545454,
+                "support": 3.0
+            },
+            "non_complaint": {
+                "precision": 0.9216589861751152,
+                "recall": 0.746268656716418,
+                "f1-score": 0.8247422680412371,
+                "support": 268.0
+            },
+            "other": {
+                "precision": 0.25,
+                "recall": 0.3157894736842105,
+                "f1-score": 0.27906976744186046,
+                "support": 38.0
+            },
+            "punctuality": {
+                "precision": 0.6972477064220184,
+                "recall": 0.7169811320754716,
+                "f1-score": 0.7069767441860465,
+                "support": 106.0
+            },
+            "refunds_payments": {
+                "precision": 0.46153846153846156,
+                "recall": 0.75,
+                "f1-score": 0.5714285714285714,
+                "support": 8.0
+            },
+            "safety_security": {
+                "precision": 0.42,
+                "recall": 0.7777777777777778,
+                "f1-score": 0.5454545454545454,
+                "support": 27.0
+            },
+            "staff_behaviour": {
+                "precision": 0.09523809523809523,
+                "recall": 0.2857142857142857,
+                "f1-score": 0.14285714285714285,
+                "support": 7.0
+            },
+            "ticketing": {
+                "precision": 0.6610169491525424,
+                "recall": 0.5909090909090909,
+                "f1-score": 0.624,
+                "support": 66.0
+            },
+            "accuracy": 0.6482334869431644,
+            "macro avg": {
+                "precision": 0.4837242894900314,
+                "recall": 0.624307530095657,
+                "f1-score": 0.5188468670377506,
+                "support": 651.0
+            },
+            "weighted avg": {
+                "precision": 0.705180039958102,
+                "recall": 0.6482334869431644,
+                "f1-score": 0.6641222514715601,
+                "support": 651.0
+            }
+        },
+        "confusion_matrix": {
+            "labels": [
+                "cleanliness",
+                "facilities_service",
+                "food_catering",
+                "medical_assistance",
+                "non_complaint",
+                "other",
+                "punctuality",
+                "refunds_payments",
+                "safety_security",
+                "staff_behaviour",
+                "ticketing"
+            ],
+            "values": [
+                [
+                    29,
+                    3,
+                    0,
+                    0,
+                    3,
+                    1,
+                    2,
+                    0,
+                    2,
+                    1,
+                    2
+                ],
+                [
+                    10,
+                    24,
+                    4,
+                    0,
+                    3,
+                    9,
+                    9,
+                    0,
+                    4,
+                    6,
+                    1
+                ],
+                [
+                    0,
+                    1,
+                    10,
+                    0,
+                    0,
+                    1,
+                    2,
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    3,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    4,
+                    12,
+                    3,
+                    200,
+                    11,
+                    6,
+                    0,
+                    18,
+                    3,
+                    10
+                ],
+                [
+                    6,
+                    3,
+                    3,
+                    0,
+                    0,
+                    12,
+                    4,
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                [
+                    3,
+                    4,
+                    2,
+                    2,
+                    8,
+                    2,
+                    76,
+                    3,
+                    0,
+                    3,
+                    3
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    6,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    0,
+                    0,
+                    1,
+                    3,
+                    0,
+                    0,
+                    21,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    4,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                ],
+                [
+                    1,
+                    1,
+                    1,
+                    0,
+                    2,
+                    4,
+                    10,
+                    3,
+                    2,
+                    3,
+                    39
+                ]
+            ]
+        }
+    }
+}
