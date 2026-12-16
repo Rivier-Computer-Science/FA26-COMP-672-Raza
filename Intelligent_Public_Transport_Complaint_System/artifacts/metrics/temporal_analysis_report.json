@@ -1,0 +1,7 @@
+{
+    "temporal_analysis_available": false,
+    "date_column": null,
+    "valid_date_percentage": 0.0,
+    "total_records": 4335,
+    "note": "The processed dataset does not contain a reliable date/time field. Monthly and yearly complaint trends cannot be calculated from this dataset."
+}

@@ -1,0 +1,9 @@
+﻿setting,C,class_weight,validation_macro_f1,validation_accuracy,execution_time_seconds
+1,0.1,None,0.251599,0.62212,0.905
+2,0.5,None,0.401005,0.695853,0.318
+3,1.0,None,0.465858,0.706605,0.356
+4,2.0,None,0.498321,0.714286,0.615
+5,0.1,balanced,0.441877,0.620584,0.139
+6,0.5,balanced,0.501331,0.654378,0.228
+7,1.0,balanced,0.506822,0.655914,0.339
+8,2.0,balanced,0.52843,0.666667,0.61

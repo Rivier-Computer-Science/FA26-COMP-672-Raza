@@ -1,0 +1,9 @@
+{
+    "total_records": 4335,
+    "complaint_records": 2549,
+    "non_complaint_records": 1786,
+    "number_of_categories": 11,
+    "number_of_complaint_categories": 10,
+    "most_common_complaint_category": "punctuality",
+    "most_common_complaint_category_count": 709
+}

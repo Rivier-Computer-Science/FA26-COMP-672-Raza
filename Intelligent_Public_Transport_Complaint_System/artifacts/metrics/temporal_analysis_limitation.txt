@@ -1,0 +1,8 @@
+TEMPORAL ANALYSIS LIMITATION
+============================
+
+The selected public transport complaint dataset does not provide a reliable date/time field in the processed records.
+
+Therefore, this project does not calculate or present monthly, yearly, or chronological complaint trends using this dataset.
+
+The project analyzes complaint category distributions and differences between complaint types instead. No dates have been invented or inferred from record order.

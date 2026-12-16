@@ -1,0 +1,22 @@
+{
+    "TF-IDF": {
+        "test_records": 651,
+        "accuracy": 0.6697388632872504,
+        "macro_precision": 0.4869830034557719,
+        "macro_recall": 0.48952800265271407,
+        "macro_f1": 0.4819901518771367,
+        "weighted_precision": 0.6765492291538076,
+        "weighted_recall": 0.6697388632872504,
+        "weighted_f1": 0.6696127117004471
+    },
+    "Sentence-BERT": {
+        "test_records": 651,
+        "accuracy": 0.6482334869431644,
+        "macro_precision": 0.4837242894900314,
+        "macro_recall": 0.624307530095657,
+        "macro_f1": 0.5188468670377506,
+        "weighted_precision": 0.705180039958102,
+        "weighted_recall": 0.6482334869431644,
+        "weighted_f1": 0.6641222514715601
+    }
+}
